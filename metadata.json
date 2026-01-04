@@ -1,0 +1,7 @@
+{
+  "name": "Sorcerer's Mandalas",
+  "description": "An interactive real-time AR-style game using hand tracking to summon and control magical spinning mandalas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
